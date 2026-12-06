@@ -1,9 +1,8 @@
-
 # Hi, I'm Arjun Singh
 
 ### Data Science | Machine Learning | Artificial Intelligence
 
-I am passionate about applying data science, machine learning, and artificial intelligence to solve real-world problems. My interests include predictive modelling, statistical analysis, deep learning, and developing intelligent applications.
+I am interested in data science, machine learning and applied AI. My projects explore predictive modelling, model evaluation and the integration of language models into practical applications.
 
 ---
 
@@ -27,19 +26,19 @@ I am passionate about applying data science, machine learning, and artificial in
 
 ### [MAGNUS — Intelligent AI Assistant](https://github.com/arjun-singh1/MAGNUS-AI-Assistant)
 
-An intelligent AI assistant integrating multiple large language model providers, voice interaction, contextual conversations, and task automation.
+A Python desktop assistant integrating multiple large language model providers, voice interaction, contextual conversations, and task automation.
 
 **Technologies:** Python, LLMs, Generative AI, API Integration
 
 ### [Customer Churn Prediction & Retention Analytics](https://github.com/arjun-singh1/ChurnPrediction-Model)
 
-A machine learning solution designed to identify customers at risk of churn and support data-driven customer retention strategies through predictive modelling and explainable AI.
+A comparison of classification models for telecom customer churn, with SHAP explanations and an illustrative retention campaign analysis.
 
 **Technologies:** Python, Scikit-learn, XGBoost, SHAP, Streamlit
 
 ### [Crop Yield Prediction](https://github.com/arjun-singh1/yield-prediction-model)
 
-A predictive analytics project exploring agricultural data and machine learning techniques to estimate crop yields.
+A regression project using historical Indian agricultural data, with chronological evaluation and a discussion of target leakage in the current model.
 
 **Technologies:** Python, Pandas, Regression, XGBoost, Streamlit
 
@@ -58,6 +57,6 @@ A predictive analytics project exploring agricultural data and machine learning 
 
 ## Connect with Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Arjun%20Singh-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arjun-singh-6b9a29335)
+[LinkedIn](https://www.linkedin.com/in/arjun-singh-6b9a29335)
 
-Open to internship opportunities, research collaborations, and challenging data science projects.
+Currently seeking internships in data science, machine learning and applied AI.
