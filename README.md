@@ -5,8 +5,6 @@
 
 I am passionate about applying data science, machine learning, and artificial intelligence to solve real-world problems. My interests include predictive modelling, statistical analysis, deep learning, and developing intelligent applications.
 
-Currently seeking internship opportunities in Data Science, Machine Learning, and Applied AI.
-
 ---
 
 ## Technical Skills
