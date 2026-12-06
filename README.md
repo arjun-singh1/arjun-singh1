@@ -25,19 +25,19 @@ I am passionate about applying data science, machine learning, and artificial in
 
 ## Featured Projects
 
-### [MAGNUS — AI Assistant](https://github.com/arjun-singh1/MAGNUS)
+### [MAGNUS — Intelligent AI Assistant](https://github.com/arjun-singh1/MAGNUS-AI-Assistant)
 
 An intelligent AI assistant integrating multiple large language model providers, voice interaction, contextual conversations, and task automation.
 
 **Technologies:** Python, LLMs, Generative AI, API Integration
 
-### [Customer Churn Prediction](https://github.com/arjun-singh1/ChurnPrediction-Model)
+### [Customer Churn Prediction & Retention Analytics](https://github.com/arjun-singh1/Customer-Churn-Prediction)
 
 A machine learning solution designed to identify customers at risk of churn and support data-driven customer retention strategies through predictive modelling and explainable AI.
 
 **Technologies:** Python, Scikit-learn, XGBoost, SHAP, Streamlit
 
-### [Crop Yield Prediction](https://github.com/arjun-singh1/yield-prediction-model)
+### [Crop Yield Prediction](https://github.com/arjun-singh1/Crop-Yield-Prediction)
 
 A predictive analytics project exploring agricultural data and machine learning techniques to estimate crop yields.
 
